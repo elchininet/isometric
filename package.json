@@ -93,7 +93,7 @@
     "postcss-loader": "^8.2.2",
     "postcss-nested": "^9.0.1",
     "rimraf": "^6.1.5",
-    "rollup": "^5.0.4",
+    "rollup": "^5.1.0",
     "rollup-plugin-dts": "^6.5.1",
     "rollup-plugin-tsconfig-paths": "^1.5.2",
     "style-loader": "^4.0.0",
