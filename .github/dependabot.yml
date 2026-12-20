@@ -14,6 +14,8 @@ updates:
     ignore:
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "ts-loader"
+        update-types: ["version-update:semver-major"]
     groups:
       dependencies-prod:
         dependency-type: "production"
