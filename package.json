@@ -92,19 +92,19 @@
     "postcss": "^8.5.35",
     "postcss-loader": "^8.2.2",
     "postcss-nested": "^9.0.1",
-    "rimraf": "^6.1.4",
-    "rollup": "^4.70.2",
+    "rimraf": "^6.1.5",
+    "rollup": "^5.0.4",
     "rollup-plugin-dts": "^6.5.1",
     "rollup-plugin-tsconfig-paths": "^1.5.2",
     "style-loader": "^4.0.0",
     "ts-jest": "^29.4.15",
-    "ts-loader": "^9.6.2",
+    "ts-loader": "^10.0.0",
     "tslib": "^2.9.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0",
-    "webpack": "^5.113.0",
+    "typescript-eslint": "^8.76.0",
+    "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.2.1"
+    "webpack-dev-server": "^6.4.1"
   },
   "engines": {
     "node": ">=12.22.0"
